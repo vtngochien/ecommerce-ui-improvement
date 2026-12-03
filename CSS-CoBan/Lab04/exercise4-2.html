@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Exercise 4.2 - Embedded Style Sheets</title>
+  <style>
+    /* Quy tắc chung khai báo trong thẻ <style> */
+    body {
+      background-color: #f4f7fb;
+      color: #1f2937;
+      font-family: Arial, sans-serif;
+      margin: 24px;
+    }
+
+    header {
+      background-color: #0f4c81;
+      color: #ffffff;
+      padding: 18px 24px;
+      border-radius: 8px;
+    }
+
+    header h1 {
+      margin: 0 0 6px 0;
+      font-size: 24px;
+    }
+
+    header p {
+      margin: 0;
+      color: #dbeafe;
+    }
+
+    .card {
+      background-color: #ffffff;
+      padding: 18px;
+      border: 1px solid #d1d5db;
+      border-radius: 8px;
+      margin-top: 20px;
+      margin-bottom: 14px;
+    }
+
+    .card h2 {
+      margin-top: 0;
+      color: #0f4c81;
+    }
+
+    .badge {
+      display: inline-block;
+      background-color: #fef3c7;
+      color: #92400e;
+      padding: 6px 12px;
+      border-radius: 4px;
+      font-weight: bold;
+    }
+
+    /* Minh họa Cascade & thứ tự ưu tiên: quy tắc viết sau đè quy tắc viết trước cùng độ ưu tiên */
+    .demo-text {
+      color: #b91c1c;
+      line-height: 1.6;
+    }
+
+    .demo-text {
+      color: #047857;
+    }
+
+    .btn-back {
+      display: inline-block;
+      background-color: #0f4c81;
+      color: #ffffff;
+      text-decoration: none;
+      padding: 10px 16px;
+      border-radius: 6px;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Exercise 4.2: Embedded Style Sheets</h1>
+    <p>Khai báo CSS trong thẻ &lt;style&gt; và quan sát nguyên tắc Cascade</p>
+  </header>
+
+  <main>
+    <section class="card">
+      <h2>Ví dụ Embedded CSS &amp; Cascade</h2>
+      <p class="demo-text">
+        Dòng này có hai quy tắc cùng selector <code>.demo-text</code> trong thẻ <code>&lt;style&gt;</code>: quy tắc sau (màu xanh lục) sẽ ghi đè quy tắc trước (màu đỏ).
+      </p>
+      <span class="badge">Ưu đãi hôm nay: Giảm 20%</span>
+    </section>
+
+    <a class="btn-back" href="../index.html">← Về trang chủ CSS-CoBan</a>
+  </main>
+</body>
+</html>

@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio Lab 04 - CSS Cơ Bản | Võ Thị Ngọc Hiển</title>
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            color: #1f2937;
+            background-color: #f3f4f6;
+        }
+        header {
+            background: linear-gradient(135deg, #4f46e5, #7c3aed);
+            color: #ffffff;
+            text-align: center;
+            padding: 2.5rem 1rem;
+            box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+        }
+        header h1 {
+            font-size: 2rem;
+            margin-bottom: 0.5rem;
+        }
+        header p {
+            font-size: 1.05rem;
+            opacity: 0.9;
+        }
+        main {
+            max-width: 960px;
+            margin: 2rem auto;
+            padding: 0 1rem;
+            display: grid;
+            gap: 1.5rem;
+        }
+        .card {
+            background: #ffffff;
+            border-radius: 12px;
+            padding: 1.75rem;
+            box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
+        }
+        .card h2 {
+            color: #4f46e5;
+            font-size: 1.35rem;
+            margin-bottom: 1rem;
+            padding-bottom: 0.5rem;
+            border-bottom: 2px solid #e5e7eb;
+        }
+        /* Thông tin cá nhân */
+        .profile-box {
+            display: flex;
+            align-items: center;
+            gap: 1.5rem;
+            flex-wrap: wrap;
+        }
+        .profile-avatar {
+            width: 115px;
+            height: 115px;
+            border-radius: 50%;
+            object-fit: cover;
+            border: 3px solid #4f46e5;
+        }
+        .profile-info p {
+            margin-bottom: 0.4rem;
+        }
+        .github-btn {
+            display: inline-block;
+            margin-top: 0.5rem;
+            padding: 0.45rem 1rem;
+            background-color: #111827;
+            color: #ffffff;
+            text-decoration: none;
+            border-radius: 6px;
+            font-size: 0.9rem;
+            font-weight: 500;
+            transition: background-color 0.2s;
+        }
+        .github-btn:hover {
+            background-color: #374151;
+        }
+        /* Danh sách bài tập */
+        .group-title {
+            font-weight: 600;
+            color: #374151;
+            margin: 1rem 0 0.6rem;
+        }
+        .exercise-grid {
+            list-style: none;
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+            gap: 0.75rem;
+        }
+        .exercise-grid li a {
+            display: block;
+            padding: 0.75rem 1rem;
+            background-color: #f9fafb;
+            border: 1px solid #e5e7eb;
+            border-left: 4px solid #4f46e5;
+            border-radius: 6px;
+            text-decoration: none;
+            color: #1f2937;
+            font-weight: 500;
+            transition: all 0.2s ease;
+        }
+        .exercise-grid li a:hover {
+            background-color: #eef2ff;
+            border-color: #4f46e5;
+            transform: translateY(-2px);
+        }
+        /* Kiến thức & Tự đánh giá */
+        .skills-list {
+            padding-left: 1.25rem;
+        }
+        .skills-list li {
+            margin-bottom: 0.5rem;
+        }
+        .reflection-text {
+            background-color: #f8fafc;
+            padding: 1.1rem;
+            border-left: 4px solid #7c3aed;
+            border-radius: 6px;
+            text-align: justify;
+        }
+        footer {
+            text-align: center;
+            padding: 1.5rem;
+            color: #6b7280;
+            font-size: 0.9rem;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>CSS Cơ Bản – Tổng hợp Lab 04</h1>
+        <p>Học phần: Phát triển ứng dụng Thương mại điện tử | UEH University</p>
+    </header>
+
+    <main>
+        <!-- 1. Thông tin cá nhân -->
+        <section class="card">
+            <h2>1. Thông tin cá nhân</h2>
+            <div class="profile-box">
+                <img src="images/avatar.jpg" alt="Ảnh đại diện Võ Thị Ngọc Hiển" class="profile-avatar">
+                <div class="profile-info">
+                    <p><strong>Họ và tên:</strong> Võ Thị Ngọc Hiển</p>
+                    <p><strong>Mã số sinh viên:</strong> 88231020183</p>
+                    <p><strong>Lớp học phần:</strong> 26C3INF50902701</p>
+                    <a href="https://github.com/vtngochien/ecommerce-ui-improvement" target="_blank" class="github-btn">
+                        GitHub Repository Cá Nhân &rarr;
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- 2. Giới thiệu về bài thực hành -->
+        <section class="card">
+            <h2>2. Giới thiệu về bài thực hành</h2>
+            <p>
+                Bài thực hành <strong>Lab 04: Introduction to CSS</strong> được thực hiện nhằm nắm vững cách sử dụng ngôn ngữ định dạng CSS để tách biệt phần nội dung HTML khỏi lớp trình bày giao diện. Thông qua chuỗi 13 bài tập từ cơ bản đến nâng cao, bài thực hành giúp làm chủ kỹ thuật bố cục, phối màu, kiểm soát khoảng cách và tối ưu kiểu chữ, từ đó nâng cao tính thẩm mỹ và trải nghiệm người dùng (UX) trên các trang web hiện đại.
+            </p>
+        </section>
+
+        <!-- 3. Danh sách và liên kết đến các Exercise -->
+        <section class="card">
+            <h2>3. Danh sách bài thực hành Lab 04 (4.1 – 4.13)</h2>
+            
+            <p class="group-title">Nhóm 1: Các cách nhúng CSS (Exercise 4.1 – 4.3)</p>
+            <ul class="exercise-grid">
+                <li><a href="Lab04/exercise4-1.html">4.1 – Inline Styles</a></li>
+                <li><a href="Lab04/exercise4-2.html">4.2 – Embedded Style Sheets</a></li>
+                <li><a href="Lab04/exercise4-3.html">4.3 – External Style Sheets</a></li>
+            </ul>
+
+            <p class="group-title">Nhóm 2: Bộ chọn CSS Selectors (Exercise 4.4 – 4.7)</p>
+            <ul class="exercise-grid">
+                <li><a href="Lab04/exercise4-4.html">4.4 – Element, Class &amp; ID Selectors</a></li>
+                <li><a href="Lab04/exercise4-5.html">4.5 – Attribute Selectors</a></li>
+                <li><a href="Lab04/exercise4-6.html">4.6 – Pseudo Selectors &amp; Lists</a></li>
+                <li><a href="Lab04/exercise4-7.html">4.7 – Contextual Selectors</a></li>
+            </ul>
+
+            <p class="group-title">Nhóm 3: Cascade, Box Model &amp; Background (Exercise 4.8 – 4.10)</p>
+            <ul class="exercise-grid">
+                <li><a href="Lab04/exercise4-8.html">4.8 – CSS Cascade</a></li>
+                <li><a href="Lab04/exercise4-9.html">4.9 – Borders, Margins &amp; Padding</a></li>
+                <li><a href="Lab04/exercise4-10.html">4.10 – Background Style</a></li>
+            </ul>
+
+            <p class="group-title">Nhóm 4: Kiểu chữ &amp; Đoạn văn bản (Exercise 4.11 – 4.13)</p>
+            <ul class="exercise-grid">
+                <li><a href="Lab04/exercise4-11.html">4.11 – CSS Font Sizes</a></li>
+                <li><a href="Lab04/exercise4-12.html">4.12 – CSS Fonts</a></li>
+                <li><a href="Lab04/exercise4-13.html">4.13 – CSS Paragraphs</a></li>
+            </ul>
+        </section>
+
+        <!-- 4. Những kiến thức và kỹ năng đã học được -->
+        <section class="card">
+            <h2>4. Những kiến thức và kỹ năng đã học được</h2>
+            <ul class="skills-list">
+                <li><strong>Tổ chức mã CSS linh hoạt:</strong> Phân biệt rõ phạm vi áp dụng của CSS nội tuyến (inline), CSS nhúng trong trang (embedded) và ưu tiên sử dụng file CSS tách rời (external) để dễ bảo trì mã nguồn.</li>
+                <li><strong>Thành thạo các bộ chọn (Selectors):</strong> Kết hợp linh hoạt bộ chọn thẻ, class, id, thuộc tính (attribute), trạng thái giả (pseudo-class) và ngữ cảnh (contextual) để định dạng chính xác từng phần tử mà không làm rối cấu trúc HTML.</li>
+                <li><strong>Kiểm soát thứ tự ưu tiên (Cascade &amp; Specificity):</strong> Hiểu cơ chế trình duyệt phân giải xung đột định dạng dựa trên độ đặc hiệu của bộ chọn và thứ tự khai báo.</li>
+                <li><strong>Làm chủ CSS Box Model:</strong> Căn chỉnh kích thước và khoảng cách chuẩn xác thông qua 4 lớp content, padding, border, margin kết hợp kỹ thuật CSS reset.</li>
+                <li><strong>Trình bày nền và nghệ thuật chữ (Typography):</strong> Tùy biến màu nền, ảnh nền, vị trí hiển thị (background-position) cũng như sử dụng đơn vị chữ tương đối (rem), font chữ và khoảng cách dòng giúp nội dung dễ đọc.</li>
+            </ul>
+        </section>
+
+        <!-- 5. Tự đánh giá sau khi hoàn thành -->
+        <section class="card">
+            <h2>5. Tự đánh giá sau khi hoàn thành</h2>
+            <p class="reflection-text">
+                Qua Lab 04, kỹ thuật tôi tâm đắc nhất là mô hình CSS Box Model và cách tính độ ưu tiên Specificity, dù ban đầu việc xử lý xung đột giữa các bộ chọn lồng nhau khá dễ gây nhầm lẫn. Những kiến thức này có tính ứng dụng trực tiếp khi xây dựng giao diện website Thương mại điện tử: tôi có thể vận dụng Box Model và Flexbox/Grid để thiết kế thẻ sản phẩm (product card) cân đối, dùng pseudo-class <code>:hover</code> tạo hiệu ứng phản hồi sinh động cho thanh menu điều hướng và nút "Thêm vào giỏ hàng", đồng thời đồng bộ hệ thống font chữ, màu sắc để làm nổi bật giá bán và khu vực đánh giá sản phẩm. Thời gian tới, tôi cần rèn luyện thêm kỹ năng thiết kế đáp ứng (Responsive Web Design) và bố cục lưới nâng cao để tối ưu hiển thị trên thiết bị di động.
+            </p>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Võ Thị Ngọc Hiển – Bài thực hành Lab 04 (CSS Cơ Bản)</p>
+    </footer>
+
+</body>
+</html>

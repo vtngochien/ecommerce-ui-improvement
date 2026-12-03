@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Exercise 4.4 - Element, Class, and ID Selectors</title>
+  <style>
+    /* 1. Element Selectors */
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #f8fafc;
+      color: #1e293b;
+      margin: 24px;
+    }
+
+    h2 {
+      color: #1d4ed8;
+      margin-top: 0;
+    }
+
+    p {
+      line-height: 1.6;
+    }
+
+    /* 2. ID Selector (duy nhất 1 phần tử trên trang) */
+    #featured-banner {
+      background-color: #1e3a8a;
+      color: #ffffff;
+      padding: 20px 24px;
+      border-radius: 10px;
+      margin-bottom: 20px;
+    }
+
+    #featured-banner p {
+      color: #dbeafe;
+      margin-bottom: 0;
+    }
+
+    /* 3. Class Selectors (dùng lại cho nhiều phần tử) */
+    .product-card {
+      background-color: #ffffff;
+      border: 1px solid #cbd5e1;
+      border-radius: 8px;
+      padding: 16px;
+      margin-bottom: 12px;
+    }
+
+    .tag-sale {
+      display: inline-block;
+      background-color: #fee2e2;
+      color: #b91c1c;
+      font-weight: bold;
+      padding: 4px 10px;
+      border-radius: 4px;
+      font-size: 13px;
+    }
+
+    .btn-back {
+      display: inline-block;
+      margin-top: 8px;
+      background-color: #1e3a8a;
+      color: #ffffff;
+      text-decoration: none;
+      padding: 10px 16px;
+      border-radius: 6px;
+    }
+  </style>
+</head>
+<body>
+  <header id="featured-banner">
+    <h1>Exercise 4.4: Element, Class &amp; ID Selectors</h1>
+    <p>Phân biệt bộ chọn thẻ HTML, lớp dùng chung (.class) và định danh duy nhất (#id)</p>
+  </header>
+
+  <main>
+    <article class="product-card">
+      <h2>Tai nghe Bluetooth Chống Ồn</h2>
+      <p>Áp dụng <strong>element selector</strong> cho thẻ <code>h2, p</code> và <strong>class selector</strong> <code>.product-card</code>.</p>
+      <span class="tag-sale">Flash Sale -25%</span>
+    </article>
+
+    <article class="product-card">
+      <h2>Bàn phím cơ không dây</h2>
+      <p>Tái sử dụng cùng class <code>.product-card</code> và <code>.tag-sale</code> cho nhiều sản phẩm khác nhau.</p>
+      <span class="tag-sale">Freeship</span>
+    </article>
+
+    <a class="btn-back" href="../index.html">← Về trang chủ CSS-CoBan</a>
+  </main>
+</body>
+</html>

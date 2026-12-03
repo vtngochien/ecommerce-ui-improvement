@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Exercise 4.7 - Contextual Selectors</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #f8fafc;
+      color: #1e293b;
+      margin: 24px;
+    }
+
+    header {
+      background-color: #134e4a;
+      color: #ffffff;
+      padding: 20px 24px;
+      border-radius: 10px;
+      margin-bottom: 20px;
+    }
+
+    header p {
+      color: #ccfbf1;
+      margin-bottom: 0;
+    }
+
+    .card {
+      background-color: #ffffff;
+      border: 1px solid #cbd5e1;
+      border-radius: 8px;
+      padding: 18px;
+      margin-bottom: 16px;
+    }
+
+    /* 1. Descendant selector (bộ chọn hậu duệ: A B) */
+    .shop-box p {
+      line-height: 1.6;
+    }
+
+    /* 2. Child selector (bộ chọn con trực tiếp: A > B) */
+    .shop-box > p {
+      border-left: 4px solid #0d9488;
+      padding-left: 12px;
+      color: #0f766e;
+    }
+
+    /* 3. Adjacent sibling selector (phần tử cùng cấp liền kề ngay sau: A + B) */
+    h3 + p {
+      font-weight: bold;
+      color: #1e293b;
+    }
+
+    /* 4. General sibling selector (các phần tử cùng cấp đứng sau: A ~ B) */
+    .highlight-note ~ p {
+      background-color: #f0fdfa;
+      padding: 8px 12px;
+      border-radius: 6px;
+    }
+
+    .btn-back {
+      display: inline-block;
+      background-color: #134e4a;
+      color: #ffffff;
+      text-decoration: none;
+      padding: 10px 16px;
+      border-radius: 6px;
+      margin-top: 8px;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Exercise 4.7: Contextual Selectors</h1>
+    <p>Sử dụng bộ chọn hậu duệ (A B), con trực tiếp (A &gt; B) và phần tử cùng cấp (A + B, A ~ B)</p>
+  </header>
+
+  <main>
+    <section class="card shop-box">
+      <h2 style="margin-top: 0; color: #134e4a;">Ngữ cảnh khối sản phẩm TMĐT</h2>
+
+      <p>Con trực tiếp của <code>.shop-box</code> (<code>.shop-box &gt; p</code>): có viền trái xanh ngọc.</p>
+
+      <div style="background-color: #f8fafc; padding: 10px 14px; border-radius: 6px; margin: 10px 0;">
+        <p style="margin: 0;">
+          Hậu duệ lồng bên trong <code>div</code> (<code>.shop-box p</code> vẫn khớp, nhưng <code>.shop-box &gt; p</code> không khớp vì không phải con trực tiếp).
+        </p>
+      </div>
+
+      <h3>Tên sản phẩm: Áo khoác gió chống nước</h3>
+      <p class="highlight-note">Đoạn liền kề ngay sau <code>h3</code> (<code>h3 + p</code>): được làm đậm tự động.</p>
+      <p>Đoạn cùng cấp đứng sau <code>.highlight-note</code> (<code>.highlight-note ~ p</code>): có nền xanh nhạt.</p>
+    </section>
+
+    <a class="btn-back" href="../index.html">← Về trang chủ CSS-CoBan</a>
+  </main>
+</body>
+</html>

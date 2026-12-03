@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Exercise 4.10 - Background Style</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #f8fafc;
+      color: #0f172a;
+      margin: 24px;
+    }
+
+    header {
+      background: linear-gradient(135deg, #0369a1, #0f172a);
+      color: #ffffff;
+      padding: 20px 24px;
+      border-radius: 10px;
+      margin-bottom: 20px;
+    }
+
+    header p {
+      color: #e0f2fe;
+      margin: 6px 0 0 0;
+    }
+
+    .card {
+      background-color: #ffffff;
+      border: 1px solid #cbd5e1;
+      border-radius: 8px;
+      padding: 18px;
+      margin-bottom: 16px;
+    }
+
+    /* Minh họa background-position trên khung ảnh nền */
+    .bg-position-box {
+      height: 150px;
+      border: 2px dashed #0284c7;
+      border-radius: 8px;
+      background-color: #e0f2fe;
+      background-image: radial-gradient(circle, #0284c7 18px, transparent 19px);
+      background-size: 44px 44px;
+      background-position: right bottom;
+      padding: 14px;
+      margin-top: 10px;
+    }
+
+    /* Minh họa CSS Sprite: dùng 1 ảnh nền lớn chứa nhiều ô màu/icon và dịch chuyển bằng background-position */
+    .sprite-row {
+      display: flex;
+      gap: 14px;
+      margin-top: 12px;
+      flex-wrap: wrap;
+    }
+
+    .sprite-icon {
+      width: 48px;
+      height: 48px;
+      border: 2px solid #334155;
+      border-radius: 8px;
+      /* Ảnh sprite 3 ô ngang (144px x 48px) */
+      background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='144' height='48'><rect x='0' y='0' width='48' height='48' fill='%23ef4444'/><rect x='48' y='0' width='48' height='48' fill='%2310b981'/><rect x='96' y='0' width='48' height='48' fill='%23f59e0b'/></svg>");
+      background-repeat: no-repeat;
+    }
+
+    .sprite-1 { background-position: 0 0; }
+    .sprite-2 { background-position: -48px 0; }
+    .sprite-3 { background-position: -96px 0; }
+
+    .btn-back {
+      display: inline-block;
+      background-color: #0369a1;
+      color: #ffffff;
+      text-decoration: none;
+      padding: 10px 16px;
+      border-radius: 6px;
+      margin-top: 8px;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Exercise 4.10: Background Style</h1>
+    <p>Định dạng màu nền, ảnh nền, background-position và kỹ thuật CSS Sprite</p>
+  </header>
+
+  <main>
+    <section class="card">
+      <h2 style="margin-top: 0; color: #0369a1;">1. Background &amp; Background-Position</h2>
+      <p style="margin: 0;">Thiết lập ảnh nền chấm bi lặp lại theo lưới 44px và canh vị trí <code>background-position: right bottom</code>.</p>
+      <div class="bg-position-box">
+        <strong>Khung minh họa Background-Position</strong>
+      </div>
+    </section>
+
+    <section class="card">
+      <h2 style="margin-top: 0; color: #0369a1;">2. Kỹ thuật CSS Sprite</h2>
+      <p style="margin: 0;">Cùng dùng một tấm ảnh sprite 144×48px nhưng đổi <code>background-position</code> (<code>0 0</code>, <code>-48px 0</code>, <code>-96px 0</code>) để hiển thị từng ô riêng biệt:</p>
+      <div class="sprite-row">
+        <div class="sprite-icon sprite-1" title="Sprite 1"></div>
+        <div class="sprite-icon sprite-2" title="Sprite 2"></div>
+        <div class="sprite-icon sprite-3" title="Sprite 3"></div>
+      </div>
+    </section>
+
+    <a class="btn-back" href="../index.html">← Về trang chủ CSS-CoBan</a>
+  </main>
+</body>
+</html>

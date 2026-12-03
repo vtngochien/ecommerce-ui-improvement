@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Exercise 4.6 - Pseudo Selectors and Lists</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #f8fafc;
+      color: #1e293b;
+      margin: 24px;
+    }
+
+    header {
+      background-color: #312e81;
+      color: #ffffff;
+      padding: 20px 24px;
+      border-radius: 10px;
+      margin-bottom: 20px;
+    }
+
+    header p {
+      color: #e0e7ff;
+      margin-bottom: 0;
+    }
+
+    /* Thanh điều hướng dạng danh sách */
+    .nav-list {
+      list-style: none;
+      padding: 0;
+      margin: 0 0 20px 0;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+
+    .nav-list li a:link,
+    .nav-list li a:visited {
+      display: inline-block;
+      padding: 10px 16px;
+      background-color: #ffffff;
+      color: #312e81;
+      border: 1px solid #c7d2fe;
+      border-radius: 6px;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    .nav-list li a:hover {
+      background-color: #4f46e5;
+      color: #ffffff;
+      border-color: #4f46e5;
+    }
+
+    .nav-list li a:active {
+      background-color: #312e81;
+      transform: scale(0.98);
+    }
+
+    /* Pseudo-classes trên danh sách tính năng/sản phẩm */
+    .feature-list {
+      background-color: #ffffff;
+      border: 1px solid #cbd5e1;
+      border-radius: 8px;
+      padding: 18px 24px;
+      margin-bottom: 16px;
+    }
+
+    .feature-list li {
+      padding: 8px 0;
+      border-bottom: 1px dashed #e2e8f0;
+    }
+
+    .feature-list li:first-child {
+      color: #047857;
+      font-weight: bold;
+    }
+
+    .feature-list li:last-child {
+      border-bottom: none;
+      color: #b45309;
+    }
+
+    .btn-back {
+      display: inline-block;
+      background-color: #312e81;
+      color: #ffffff;
+      text-decoration: none;
+      padding: 10px 16px;
+      border-radius: 6px;
+    }
+
+    .btn-back:hover {
+      background-color: #4338ca;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Exercise 4.6: Pseudo Selectors and Lists</h1>
+    <p>Định dạng trạng thái liên kết (:link, :visited, :hover, :active), vị trí phần tử (:first-child, :last-child) và danh sách điều hướng</p>
+  </header>
+
+  <main>
+    <nav aria-label="Danh mục điều hướng">
+      <ul class="nav-list">
+        <li><a href="#sec-nav">Trang chủ</a></li>
+        <li><a href="#sec-list">Sản phẩm mới</a></li>
+        <li><a href="#sec-promo">Khuyến mãi</a></li>
+        <li><a href="#sec-support">Hỗ trợ</a></li>
+      </ul>
+    </nav>
+
+    <section id="sec-list" class="feature-list">
+      <h2 style="margin-top: 0; color: #312e81;">Danh sách quyền lợi khách hàng</h2>
+      <ul>
+        <li>Mục đầu tiên (:first-child): Miễn phí vận chuyển cho đơn từ 299.000đ.</li>
+        <li>Mục giữa: Đổi trả linh hoạt trong vòng 15 ngày nếu lỗi nhà sản xuất.</li>
+        <li>Mục cuối cùng (:last-child): Tích điểm thành viên cho mọi đơn hàng thành công.</li>
+      </ul>
+    </section>
+
+    <a class="btn-back" href="../index.html">← Về trang chủ CSS-CoBan</a>
+  </main>
+</body>
+</html>

@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Exercise 4.8 - CSS Cascade & Specificity</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #f8fafc;
+      color: #1e293b;
+      margin: 24px;
+    }
+
+    header {
+      background-color: #581c87;
+      color: #ffffff;
+      padding: 20px 24px;
+      border-radius: 10px;
+      margin-bottom: 20px;
+    }
+
+    header p {
+      color: #f3e8ff;
+      margin-bottom: 0;
+    }
+
+    .card {
+      background-color: #ffffff;
+      border: 1px solid #cbd5e1;
+      border-radius: 8px;
+      padding: 18px;
+      margin-bottom: 16px;
+    }
+
+    /* Mức 1: Element selector (specificity thấp) */
+    p.cascade-demo {
+      color: #dc2626;
+      background-color: #fef2f2;
+      padding: 10px 14px;
+      border-radius: 6px;
+    }
+
+    /* Mức 2: Class selector kết hợp (specificity cao hơn element đơn thuần) */
+    .card .cascade-demo.highlight {
+      color: #047857;
+      background-color: #ecfdf5;
+    }
+
+    /* Mức 3: ID selector (specificity cao hơn class) */
+    #priority-item {
+      color: #1d4ed8;
+      background-color: #eff6ff;
+      font-weight: bold;
+    }
+
+    .btn-back {
+      display: inline-block;
+      background-color: #581c87;
+      color: #ffffff;
+      text-decoration: none;
+      padding: 10px 16px;
+      border-radius: 6px;
+      margin-top: 8px;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Exercise 4.8: CSS Cascade &amp; Specificity</h1>
+    <p>Tìm hiểu Cascade, độ ưu tiên Specificity (ID &gt; Class &gt; Element) và Inline style</p>
+  </header>
+
+  <main>
+    <section class="card">
+      <h2 style="margin-top: 0; color: #581c87;">Minh họa thứ tự ưu tiên quy tắc CSS</h2>
+
+      <p class="cascade-demo">
+        1. Chỉ dùng <code>.cascade-demo</code>: nền đỏ nhạt, chữ đỏ.
+      </p>
+
+      <p class="cascade-demo highlight">
+        2. Thêm class <code>.highlight</code> trong <code>.card</code>: thắng quy tắc đỏ, đổi sang xanh ngọc.
+      </p>
+
+      <p id="priority-item" class="cascade-demo highlight">
+        3. Có thêm <code>#priority-item</code>: ID thắng class, đổi sang xanh dương đậm.
+      </p>
+
+      <p id="priority-item" class="cascade-demo highlight" style="color: #b45309; background-color: #fffbeb;">
+        4. Thêm inline <code>style="..."</code>: thắng cả ID selector, đổi sang màu hổ phách.
+      </p>
+    </section>
+
+    <a class="btn-back" href="../index.html">← Về trang chủ CSS-CoBan</a>
+  </main>
+</body>
+</html>

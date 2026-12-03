@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Exercise 4.13 - CSS Paragraphs</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #f8fafc;
+      color: #0f172a;
+      margin: 24px;
+    }
+
+    header {
+      background-color: #7c2d12;
+      color: #ffffff;
+      padding: 20px 24px;
+      border-radius: 10px;
+      margin-bottom: 20px;
+    }
+
+    header p {
+      color: #fed7aa;
+      margin: 6px 0 0 0;
+    }
+
+    .card {
+      background-color: #ffffff;
+      border: 1px solid #cbd5e1;
+      border-radius: 8px;
+      padding: 20px;
+      margin-bottom: 16px;
+    }
+
+    /* text-transform + letter-spacing + text-shadow trên tiêu đề/nhãn */
+    .promo-banner-title {
+      text-transform: uppercase;
+      letter-spacing: 2px;
+      text-shadow: 2px 2px 4px rgba(124, 45, 18, 0.25);
+      color: #9a3412;
+      margin-top: 0;
+      text-align: center;
+    }
+
+    /* text-indent + line-height + text-align cho đoạn mô tả */
+    .indented-paragraph {
+      text-indent: 32px;
+      line-height: 1.8;
+      text-align: justify;
+      color: #1e293b;
+      margin-bottom: 14px;
+    }
+
+    .spaced-tagline {
+      text-transform: capitalize;
+      letter-spacing: 1px;
+      text-align: right;
+      color: #475569;
+      font-style: italic;
+      margin-bottom: 0;
+    }
+
+    .btn-back {
+      display: inline-block;
+      background-color: #7c2d12;
+      color: #ffffff;
+      text-decoration: none;
+      padding: 10px 16px;
+      border-radius: 6px;
+      margin-top: 8px;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Exercise 4.13: CSS Paragraphs</h1>
+    <p>Định dạng đoạn văn: text-align, text-indent, line-height, text-transform, letter-spacing và text-shadow</p>
+  </header>
+
+  <main>
+    <section class="card">
+      <h2 class="promo-banner-title">Siêu sale cuối năm – ưu đãi độc quyền</h2>
+
+      <p class="indented-paragraph">
+        Đoạn văn này sử dụng <code>text-indent: 32px</code> để thụt đầu dòng, <code>line-height: 1.8</code> giúp tăng độ thoáng giữa các dòng và <code>text-align: justify</code> để căn đều hai lề. Khi áp dụng cho phần mô tả sản phẩm hoặc chính sách mua hàng trên website thương mại điện tử, người đọc sẽ dễ theo dõi nội dung dài mà không bị rối mắt.
+      </p>
+
+      <p class="spaced-tagline">
+        căn lề phải (text-align: right) · giãn chữ (letter-spacing: 1px) · viết hoa chữ cái đầu (text-transform: capitalize)
+      </p>
+    </section>
+
+    <a class="btn-back" href="../index.html">← Về trang chủ CSS-CoBan</a>
+  </main>
+</body>
+</html>

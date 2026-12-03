@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="vi" style="font-size: 16px;">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Exercise 4.11 - CSS Font Sizes</title>
+  <style>
+    html {
+      font-size: 16px; /* 1rem = 16px */
+    }
+
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #f8fafc;
+      color: #0f172a;
+      margin: 24px;
+    }
+
+    header {
+      background-color: #1e293b;
+      color: #ffffff;
+      padding: 20px 24px;
+      border-radius: 10px;
+      margin-bottom: 20px;
+    }
+
+    header p {
+      color: #cbd5e1;
+      margin: 6px 0 0 0;
+    }
+
+    .card {
+      background-color: #ffffff;
+      border: 1px solid #cbd5e1;
+      border-radius: 8px;
+      padding: 18px;
+      margin-bottom: 16px;
+    }
+
+    .size-px {
+      font-size: 14px;
+    }
+
+    .size-rem {
+      font-size: 1.25rem; /* 20px khi root = 16px */
+    }
+
+    .size-percent {
+      font-size: 112.5%; /* 18px khi cha = 16px */
+    }
+
+    /* Minh họa em bị nhân cấp số nếu lồng nhau */
+    .parent-em {
+      font-size: 1.2em;
+      background-color: #f1f5f9;
+      padding: 12px;
+      border-radius: 6px;
+      margin-top: 10px;
+    }
+
+    .child-em {
+      font-size: 1.2em; /* 1.2 * 1.2 = 1.44 lần so với gốc */
+      margin-top: 8px;
+      color: #0369a1;
+      font-weight: bold;
+    }
+
+    .btn-back {
+      display: inline-block;
+      background-color: #1e293b;
+      color: #ffffff;
+      text-decoration: none;
+      padding: 10px 16px;
+      border-radius: 6px;
+      margin-top: 8px;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Exercise 4.11: CSS Font Sizes</h1>
+    <p>Thiết lập kích thước chữ bằng px, rem, % và em</p>
+  </header>
+
+  <main>
+    <section class="card">
+      <h2 style="margin-top: 0; color: #1e293b;">So sánh các đơn vị kích thước chữ</h2>
+
+      <p class="size-px">1. Đơn vị cố định <code>14px</code>: Giá sản phẩm chuẩn niêm yết 499.000đ.</p>
+      <p class="size-rem">2. Đơn vị <code>1.25rem</code> (20px): Tiêu đề phụ ăn theo kích thước gốc của thẻ <code>&lt;html&gt;</code>.</p>
+      <p class="size-percent">3. Đơn vị phần trăm <code>112.5%</code>: Tăng kích thước tương đối so với phần tử chứa.</p>
+
+      <div class="parent-em">
+        Khối cha dùng <code>1.2em</code>:
+        <div class="child-em">
+          Khối con lồng bên trong cũng dùng <code>1.2em</code> nên phóng lớn tích lũy theo khối cha.
+        </div>
+      </div>
+    </section>
+
+    <a class="btn-back" href="../index.html">← Về trang chủ CSS-CoBan</a>
+  </main>
+</body>
+</html>
