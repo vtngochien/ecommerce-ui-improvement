@@ -15,7 +15,7 @@ Hoàn thành đầy đủ 19 bài tập (Exercise 7.1 đến 7.19) nhằm nắm 
 - `images/`: Tài nguyên hình ảnh sử dụng trong các bài tập.
 
 ## Đường dẫn triển khai (GitHub Pages)
-- Trang chủ Lab 07: https://vtngochien.github.io/NGOCHIEN/Lab07-CSS-Layout/
+- Trang chủ Lab 07: https://vtngochien.github.io/ecommerce-ui-improvement/Lab07-CSS-Layout/
 
 ## Hướng dẫn truy cập
 Truy cập đường dẫn GitHub Pages ở trên, sau đó nhấp trực tiếp vào từng thẻ **Exercise 7.1** đến **Exercise 7.19** trên trang chủ để xem kết quả hiển thị thực tế trên trình duyệt.
