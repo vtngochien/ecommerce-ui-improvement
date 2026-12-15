@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+   <meta charset="utf-8" />
+   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+   <title>Lab 07 Portfolio - Võ Thị Ngọc Hiển</title>
+   <style>
+      :root {
+         --primary: #1b365d;
+         --accent: #0077b6;
+         --bg: #f4f7fa;
+         --card: #ffffff;
+         --text: #2b2d42;
+         --muted: #5c677d;
+      }
+      * { box-sizing: border-box; margin: 0; padding: 0; }
+      body {
+         font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+         background-color: var(--bg);
+         color: var(--text);
+         line-height: 1.6;
+      }
+      header {
+         background: linear-gradient(135deg, var(--primary), var(--accent));
+         color: #fff;
+         padding: 2.5rem 1rem;
+         text-align: center;
+      }
+      header h1 { font-size: 1.9rem; margin-bottom: 0.4rem; }
+      header p { opacity: 0.9; font-size: 1rem; }
+      .container {
+         max-width: 1000px;
+         margin: -1.5rem auto 2.5rem;
+         padding: 0 1rem;
+      }
+      .card {
+         background: var(--card);
+         border-radius: 10px;
+         padding: 1.6rem;
+         margin-bottom: 1.5rem;
+         box-shadow: 0 4px 12px rgba(0, 0, 0, 0.06);
+      }
+      h2 {
+         color: var(--primary);
+         border-left: 4px solid var(--accent);
+         padding-left: 0.75rem;
+         margin-bottom: 1rem;
+         font-size: 1.3rem;
+      }
+      .profile-grid {
+         display: flex;
+         align-items: center;
+         gap: 1.5rem;
+         flex-wrap: wrap;
+      }
+      .avatar {
+         width: 105px;
+         height: 105px;
+         border-radius: 50%;
+         object-fit: cover;
+         border: 3px solid var(--accent);
+         box-shadow: 0 3px 10px rgba(0, 0, 0, 0.12);
+         flex-shrink: 0;
+      }
+      .profile-info p { margin-bottom: 0.35rem; }
+      .profile-info a { color: var(--accent); text-decoration: none; font-weight: 600; }
+      .profile-info a:hover { text-decoration: underline; }
+      .exercise-grid {
+         display: grid;
+         grid-template-columns: repeat(auto-fill, minmax(210px, 1fr));
+         gap: 0.85rem;
+      }
+      .ex-item {
+         display: block;
+         padding: 0.8rem 1rem;
+         background: #f8fafc;
+         border: 1px solid #dce4ec;
+         border-radius: 8px;
+         text-decoration: none;
+         color: var(--text);
+         transition: all 0.25s ease;
+      }
+      .ex-item:hover {
+         background: var(--accent);
+         color: #fff;
+         border-color: var(--accent);
+         transform: translateY(-2px);
+      }
+      .ex-item strong { display: block; font-size: 0.95rem; }
+      .ex-item span { font-size: 0.82rem; opacity: 0.85; }
+      .skills-list { padding-left: 1.2rem; }
+      .skills-list li { margin-bottom: 0.5rem; }
+      footer {
+         text-align: center;
+         padding: 1.5rem;
+         color: var(--muted);
+         font-size: 0.9rem;
+      }
+   </style>
+</head>
+<body>
+
+<header>
+   <h1>BÁO CÁO THỰC HÀNH LAB 07 – CSS LAYOUT &amp; HIỆU ỨNG</h1>
+   <p>Học phần: Phát triển ứng dụng Thương mại điện tử – UEH</p>
+</header>
+
+<div class="container">
+   <section class="card">
+      <h2>1. Thông tin sinh viên</h2>
+      <div class="profile-grid">
+         <img class="avatar" src="https://i.pinimg.com/736x/01/d6/6d/01d66d08d74f79e87b316a8482ff9893.jpg" alt="Ảnh đại diện Võ Thị Ngọc Hiển" />
+         <div class="profile-info">
+            <p><strong>Họ và tên:</strong> Võ Thị Ngọc Hiển</p>
+            <p><strong>Mã số sinh viên:</strong> 88231020183</p>
+            <p><strong>Lớp học phần:</strong> 26C3INF50902701</p>
+            <p><strong>GitHub cá nhân:</strong> <a href="https://github.com/vtngochien" target="_blank">https://github.com/vtngochien</a></p>
+         </div>
+      </div>
+   </section>
+
+   <section class="card">
+      <h2>2. Giới thiệu về bài thực hành</h2>
+      <p>
+         Chuỗi 19 bài thực hành trong <strong>Lab 07</strong> tập trung vào các kỹ thuật dàn trang và tạo hiệu ứng trực quan bằng CSS hiện đại. Nếu HTML đóng vai trò xây dựng khung nội dung thì CSS giúp tổ chức bố cục nhiều cột khoa học, tự động thích ứng trên cả màn hình máy tính lẫn điện thoại, đồng thời bổ sung các chuyển động mượt mà nhằm nâng cao trải nghiệm thị giác cho người dùng trên website.
+      </p>
+   </section>
+
+   <section class="card">
+      <h2>3. Danh sách bài thực hành (Exercise 7.1 – 7.19)</h2>
+      <div class="exercise-grid">
+         <a class="ex-item" href="lab07-exercise01.html"><strong>Exercise 7.1</strong><span>Normal Document Flow</span></a>
+         <a class="ex-item" href="lab07-exercise02.html"><strong>Exercise 7.2</strong><span>Relative Positioning</span></a>
+         <a class="ex-item" href="lab07-exercise03.html"><strong>Exercise 7.3</strong><span>Absolute Positioning</span></a>
+         <a class="ex-item" href="lab07-exercise04.html"><strong>Exercise 7.4</strong><span>Controlling z-index</span></a>
+         <a class="ex-item" href="lab07-exercise05.html"><strong>Exercise 7.5</strong><span>Floating Elements</span></a>
+         <a class="ex-item" href="lab07-exercise06.html"><strong>Exercise 7.6</strong><span>Floating in a Container</span></a>
+         <a class="ex-item" href="lab07-exercise07.html"><strong>Exercise 7.7</strong><span>Floating Multiple Items</span></a>
+         <a class="ex-item" href="lab07-exercise08.html"><strong>Exercise 7.8</strong><span>Floating and Clearing</span></a>
+         <a class="ex-item" href="lab07-exercise09.html"><strong>Exercise 7.9</strong><span>Overlay Positioning</span></a>
+         <a class="ex-item" href="lab07-exercise10.html"><strong>Exercise 7.10</strong><span>Two-Column Layout</span></a>
+         <a class="ex-item" href="lab07-exercise11.html"><strong>Exercise 7.11</strong><span>Three-Column Layout</span></a>
+         <a class="ex-item" href="lab07-exercise12.html"><strong>Exercise 7.12</strong><span>Media Queries</span></a>
+         <a class="ex-item" href="lab07-exercise12.html"><strong>Exercise 7.13</strong><span>Responsive Viewport &amp; Select</span></a>
+         <a class="ex-item" href="lab07-exercise14.html"><strong>Exercise 7.14</strong><span>2D Transforms</span></a>
+         <a class="ex-item" href="lab07-exercise15.html"><strong>Exercise 7.15</strong><span>CSS Transitions</span></a>
+         <a class="ex-item" href="lab07-exercise16.html"><strong>Exercise 7.16</strong><span>Hover Zoom Transitions</span></a>
+         <a class="ex-item" href="lab07-exercise17.html"><strong>Exercise 7.17</strong><span>CSS3 Image Filters</span></a>
+         <a class="ex-item" href="lab07-exercise18.html"><strong>Exercise 7.18</strong><span>Keyframe Animations</span></a>
+         <a class="ex-item" href="lab07-exercise19.html"><strong>Exercise 7.19</strong><span>Bootstrap Grid System</span></a>
+      </div>
+   </section>
+
+   <section class="card">
+      <h2>4. Kiến thức và kỹ năng đã tiếp thu</h2>
+      <ul class="skills-list">
+         <li><strong>Kiểm soát luồng hiển thị và định vị phần tử:</strong> Hiểu rõ cách trình duyệt sắp xếp thẻ block/inline tự nhiên, biết kết hợp <code>position: relative</code>, <code>absolute</code> và <code>z-index</code> để gắn nhãn nổi (như dải ruy-băng NEW) đè lên hình ảnh.</li>
+         <li><strong>Xây dựng bố cục nhiều cột:</strong> Thành thạo kỹ thuật thả nổi phần tử với <code>float</code>, xử lý ngắt dòng bằng <code>clear</code> để tổ chức giao diện 2 cột và 3 cột cân đối.</li>
+         <li><strong>Thiết kế web đáp ứng (Responsive):</strong> Biết khai báo thẻ <code>viewport</code>, tách CSS theo <code>@media</code> query (chuyển menu danh sách sang hộp chọn <code>&lt;select&gt;</code> trên di động) và tận dụng hệ thống lưới 12 cột của Bootstrap.</li>
+         <li><strong>Hiệu ứng tương tác trực quan:</strong> Biết ứng dụng <code>transform</code> (xoay, thu phóng), <code>transition</code> (chuyển màu nút, phóng to thẻ sản phẩm khi rê chuột), bộ lọc màu <code>filter</code> và chuyển động liên tục bằng <code>@keyframes</code>.</li>
+      </ul>
+   </section>
+
+   <section class="card">
+      <h2>5. Tự đánh giá sau khi hoàn thành</h2>
+      <p>
+         Qua 19 bài thực hành của Lab 07, kỹ thuật quan trọng nhất tôi nắm được là tư duy chia bố cục nhiều cột kết hợp thiết kế đáp ứng (Responsive) bằng Media Queries và Bootstrap Grid. Trong đó, phần định vị lớp đè (Exercise 7.9) và chuyển đổi bố cục mobile (Exercise 7.12–7.13) mang lại nhiều giá trị thực tiễn nhất nhưng cũng đòi hỏi sự tỉ mỉ khi tính toán khoảng cách và kiểm tra đường dẫn file CSS. Những kiến thức này có thể vận dụng trực tiếp để xây dựng giao diện trang thương mại điện tử: chia lưới danh mục sản phẩm, gắn nhãn giảm giá/sản phẩm mới lên ảnh, tạo hiệu ứng phóng to khi khách hàng rê chuột xem chi tiết và tối ưu hiển thị trên điện thoại. Thời gian tới, tôi cần rèn luyện thêm Flexbox và CSS Grid hiện đại để xử lý bố cục phức tạp nhanh gọn hơn.
+      </p>
+   </section>
+</div>
+
+<footer>
+   <p>&copy; 2026 Võ Thị Ngọc Hiển (88231020183) – Lớp HP: 26C3INF50902701</p>
+</footer>
+
+</body>
+</html>

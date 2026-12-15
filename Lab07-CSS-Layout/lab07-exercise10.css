@@ -1,0 +1,24 @@
+header, footer {
+   color: white;
+   background-color: #213643;
+   padding: 0.5em;
+}
+
+main {
+   width: 45em;
+   margin-left: auto;
+   margin-right: auto;
+}
+
+nav {
+   color: white;
+   background-color: #A9A9A9;
+   padding: 0.5em;
+   width: 10em;
+   float: left;
+}
+
+div#main {
+   padding: 0.5em;
+   margin-left: 12em;
+}
